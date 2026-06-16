@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather
+    </title>
+    <link rel="stylesheet" href="./assets/style.css">
+    <script src="./assets/script.js" defer></script>
+</head>
+<body>
+    <div class="card" id="card">
+
+  <div class="search">
+    <input type="text" id="cityInput" placeholder="Search city…" spellcheck="false" />
+    <button id="searchBtn" aria-label="Search">
+      <div class="spinner"></div>
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+    </button>
+  </div>
+
+  <div class="error" id="error">City not found — check the spelling and try again.</div>
+
+  <div class="weather" id="weather">
+    <img src="./assets/images/rain.png" class="weather-icon" id="weatherIcon" alt="Weather icon" />
+    <span class="weather-condition" id="weatherCondition">Rain</span>
+    <h1 class="temp" id="temp">22°</h1>
+    <h2 class="city" id="city">New York</h2>
+
+    <div class="divider"></div>
+
+    <div class="details">
+      <div class="col">
+        <div class="col-icon">
+          <!-- droplet icon -->
+          <svg viewBox="0 0 24 24"><path d="M12 2C12 2 5 10.5 5 15a7 7 0 0014 0c0-4.5-7-13-7-13z"/></svg>
+        </div>
+        <div class="col-text">
+          <p id="humidity">50%</p>
+          <p>Humidity</p>
+        </div>
+      </div>
+      <div class="col">
+        <div class="col-icon">
+          <!-- wind icon -->
+          <svg viewBox="0 0 24 24"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg>
+        </div>
+        <div class="col-text">
+          <p id="wind">15 km/h</p>
+          <p>Wind Speed</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <p class="hint" id="hint">Press Enter or click search</p>
+</div>
+
+</body>
+</html>
